@@ -1,1 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — TriLock Vault</title>
+  <style>
+    :root {
+      --bg: #080d1a;
+      --surface: #0f1623;
+      --border: #1e2a40;
+      --emerald: #10b981;
+      --cyan: #06b6d4;
+      --violet: #8b5cf6;
+      --danger: #ef4444;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --navy: #1a237e;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      padding: 0 16px 60px;
+    }
+    header {
+      background: linear-gradient(135deg, var(--navy) 0%, #0d1b4a 100%);
+      border-bottom: 1px solid var(--border);
+      padding: 40px 24px 32px;
+      text-align: center;
+    }
+    .logo-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: rgba(16,185,129,0.12);
+      border: 1px solid var(--emerald);
+      border-radius: 32px;
+      padding: 6px 18px 6px 10px;
+      margin-bottom: 20px;
+    }
+    .logo-badge svg { width: 22px; height: 22px; }
+    .logo-badge span { font-size: 13px; font-weight: 600; color: var(--emerald); }
+    header h1 { font-size: clamp(24px, 5vw, 36px); font-weight: 800; color: #fff; }
+    header p { color: var(--muted); margin-top: 8px; font-size: 14px; }
+    .container { max-width: 780px; margin: 40px auto 0; }
+    .callout {
+      border-radius: 12px;
+      padding: 16px 20px;
+      margin: 24px 0;
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
+    }
+    .callout.important { background: rgba(16,185,129,0.08); border: 1px solid rgba(16,185,129,0.3); }
+    .callout.caution   { background: rgba(239,68,68,0.08);  border: 1px solid rgba(239,68,68,0.3);  }
+    .callout.note      { background: rgba(6,182,212,0.08);  border: 1px solid rgba(6,182,212,0.3);  }
+    .callout-icon { font-size: 20px; flex-shrink: 0; margin-top: 2px; }
+    .callout-body { font-size: 14px; }
+    .callout-body strong { display: block; margin-bottom: 4px; font-size: 13px; text-transform: uppercase; letter-spacing: .05em; }
+    .callout.important .callout-body strong { color: var(--emerald); }
+    .callout.caution   .callout-body strong { color: var(--danger); }
+    .callout.note      .callout-body strong { color: var(--cyan); }
+    section { margin-top: 40px; }
+    h2 {
+      font-size: 20px; font-weight: 700; color: #fff;
+      border-left: 3px solid var(--emerald);
+      padding-left: 14px; margin-bottom: 16px;
+    }
+    h3 { font-size: 15px; font-weight: 600; color: var(--cyan); margin: 20px 0 8px; }
+    p { color: var(--muted); margin-bottom: 12px; }
+    table {
+      width: 100%; border-collapse: collapse;
+      margin: 16px 0; font-size: 14px;
+    }
+    th {
+      background: var(--surface); color: var(--emerald);
+      text-align: left; padding: 10px 14px;
+      border-bottom: 1px solid var(--border);
+      font-size: 12px; text-transform: uppercase; letter-spacing: .06em;
+    }
+    td { padding: 10px 14px; border-bottom: 1px solid var(--border); color: var(--muted); }
+    tr:last-child td { border-bottom: none; }
+    .badge-no  { color: #ef4444; font-weight: 700; }
+    .badge-yes { color: #10b981; font-weight: 700; }
+    code {
+      background: rgba(255,255,255,0.07); border-radius: 4px;
+      padding: 2px 6px; font-family: 'JetBrains Mono', monospace; font-size: 13px;
+      color: var(--violet);
+    }
+    ul { color: var(--muted); padding-left: 20px; margin-bottom: 12px; }
+    li { margin-bottom: 6px; }
+    ol { color: var(--muted); padding-left: 20px; margin-bottom: 12px; }
+    .layer-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 12px; margin: 16px 0;
+    }
+    .layer-card {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 12px; padding: 16px;
+    }
+    .layer-num { font-size: 11px; font-weight: 700; color: var(--muted); text-transform: uppercase; letter-spacing: .08em; }
+    .layer-algo { font-size: 15px; font-weight: 700; color: #fff; margin: 4px 0 2px; }
+    .layer-key  { font-size: 12px; color: var(--emerald); }
+    footer {
+      text-align: center; color: var(--muted); font-size: 12px;
+      margin-top: 60px; padding-top: 20px;
+      border-top: 1px solid var(--border);
+    }
+  </style>
+</head>
+<body>
 
+<header>
+  <div class="logo-badge">
+    <svg viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="2">
+      <rect x="3" y="11" width="18" height="11" rx="2"/>
+      <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+    </svg>
+    <span>TriLock Vault</span>
+  </div>
+  <h1>Privacy Policy</h1>
+  <p>Effective Date: November 30, 2026 &nbsp;·&nbsp; Last Updated: November 30, 2026</p>
+</header>
+
+<div class="container">
+
+  <!-- Overview -->
+  <section>
+    <h2>1. Overview</h2>
+    <p>TriLock Vault is a <strong style="color:#fff">100% offline, local-only</strong> file and data encryption app for Android. We are deeply committed to your privacy.</p>
+
+    <div class="callout important">
+      <div class="callout-icon">🔒</div>
+      <div class="callout-body">
+        <strong>No Data Collection — Ever</strong>
+        TriLock Vault does not collect, transmit, share, sell, or store any of your personal data on any external server. Everything stays on your device — always.
+      </div>
+    </div>
+  </section>
+
+  <!-- What we don't collect -->
+  <section>
+    <h2>2. Information We Do NOT Collect</h2>
+    <table>
+      <thead><tr><th>Data Type</th><th>Collected?</th></tr></thead>
+      <tbody>
+        <tr><td>Personal identity (name, email, phone number)</td><td class="badge-no">❌ Never</td></tr>
+        <tr><td>Location data (GPS, IP, network)</td><td class="badge-no">❌ Never</td></tr>
+        <tr><td>Device identifiers (IMEI, advertising ID)</td><td class="badge-no">❌ Never</td></tr>
+        <tr><td>Contacts, calendar, or SMS</td><td class="badge-no">❌ Never</td></tr>
+        <tr><td>Usage statistics or analytics</td><td class="badge-no">❌ Never</td></tr>
+        <tr><td>Crash reports</td><td class="badge-no">❌ Never</td></tr>
+        <tr><td>Encrypted file contents or metadata</td><td class="badge-no">❌ Never</td></tr>
+        <tr><td>Passwords or passphrases</td><td class="badge-no">❌ Never</td></tr>
+        <tr><td>Biometric data (fingerprints, face data)</td><td class="badge-no">❌ Never</td></tr>
+        <tr><td>Photos or files you encrypt</td><td class="badge-no">❌ Never</td></tr>
+        <tr><td>Any data whatsoever to external servers</td><td class="badge-no">❌ Never</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- How data is stored -->
+  <section>
+    <h2>3. How Your Data Is Stored (On-Device Only)</h2>
+    <p>All data processed by TriLock Vault stays entirely on your device in the app's private, sandboxed storage directory. No other app can access this directory without root access.</p>
+
+    <h3>3.1 Triple Encryption Architecture</h3>
+    <p>Every file and secret note you vault is protected by <strong style="color:#fff">three independent encryption layers</strong>, applied in sequence:</p>
+
+    <div class="layer-grid">
+      <div class="layer-card">
+        <div class="layer-num">Layer 1</div>
+        <div class="layer-algo">AES-256-GCM</div>
+        <div class="layer-key">256-bit key · Authenticated</div>
+      </div>
+      <div class="layer-card">
+        <div class="layer-num">Layer 2</div>
+        <div class="layer-algo">ChaCha20-Poly1305</div>
+        <div class="layer-key">256-bit key · Authenticated</div>
+      </div>
+      <div class="layer-card">
+        <div class="layer-num">Layer 3</div>
+        <div class="layer-algo">Serpent-256-GCM</div>
+        <div class="layer-key">256-bit key · Authenticated</div>
+      </div>
+    </div>
+
+    <p>All layers use authenticated encryption with HMAC-SHA512 integrity verification. Keys are derived via <strong style="color:#fff">Argon2id</strong> (32 MB memory, 5 iterations, 2 lanes).</p>
+
+    <h3>3.2 Android Keystore (Hardware-Backed Seal)</h3>
+    <p>An additional hardware-bound seal is applied using the Android Keystore System, with <strong style="color:#fff">StrongBox</strong> (dedicated security chip) preferred over TEE. Encrypted containers cannot be decrypted outside your specific device and app installation.</p>
+
+    <h3>3.3 Key Derivation</h3>
+    <p>Your passphrase is <strong style="color:#fff">never stored</strong> in any form on disk. It is held only in RAM during active vault session, then zeroed from memory when the vault locks.</p>
+
+    <h3>3.4 Biometric Authentication</h3>
+    <p>TriLock Vault optionally uses your device's biometric hardware (fingerprint or face recognition) solely to gate vault access. <strong style="color:#fff">The app never receives, processes, or stores any biometric data.</strong> All biometric verification is handled exclusively by the Android BiometricManager system API.</p>
+
+    <h3>3.5 Secure Memory Handling</h3>
+    <ul>
+      <li>Decryption is performed entirely in RAM — no plaintext is ever written to disk or temporary files</li>
+      <li>Sensitive byte buffers are <strong style="color:#fff">zeroed after use</strong></li>
+      <li>The clipboard is wiped automatically after a user-configurable timeout (15–60 seconds)</li>
+      <li>The Android <code>EXTRA_IS_SENSITIVE</code> clipboard flag prevents data from appearing in clipboard history (Android 13+)</li>
+    </ul>
+  </section>
+
+  <!-- Permissions -->
+  <section>
+    <h2>4. Permissions Used</h2>
+    <table>
+      <thead><tr><th>Permission</th><th>Purpose</th></tr></thead>
+      <tbody>
+        <tr>
+          <td><code>USE_BIOMETRIC</code></td>
+          <td>Allow biometric/PIN device unlock gate (optional feature)</td>
+        </tr>
+        <tr>
+          <td><code>READ_MEDIA_IMAGES</code> <span style="font-size:12px;color:var(--muted)">(API 33+)</span></td>
+          <td>Let you pick photos from your gallery to encrypt</td>
+        </tr>
+        <tr>
+          <td><code>READ_EXTERNAL_STORAGE</code> <span style="font-size:12px;color:var(--muted)">(API ≤32)</span></td>
+          <td>Let you pick files/photos to encrypt on older Android</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="callout note">
+      <div class="callout-icon">ℹ️</div>
+      <div class="callout-body">
+        <strong>No Internet Permission</strong>
+        TriLock Vault does <em>not</em> hold the <code>INTERNET</code> permission. It is physically incapable of sending any data over a network. You can verify this by inspecting the APK manifest with any APK analyser.
+      </div>
+    </div>
+  </section>
+
+  <!-- Import flow -->
+  <section>
+    <h2>5. Data You Import Into the Vault</h2>
+    <p>When you import a file or photo into TriLock Vault:</p>
+    <ol>
+      <li>The file is <strong style="color:#fff">read from your chosen location</strong> (storage or gallery)</li>
+      <li>It is immediately <strong style="color:#fff">triple-encrypted in RAM</strong> using your passphrase</li>
+      <li>The encrypted container is written to the <strong style="color:#fff">app's private sandbox</strong> directory</li>
+      <li>The original file in its source location is <strong style="color:#fff">not modified or deleted</strong> by the app</li>
+      <li>The plaintext data is <strong style="color:#fff">zeroed from RAM</strong> as soon as encryption completes</li>
+    </ol>
+  </section>
+
+  <!-- No third party -->
+  <section>
+    <h2>6. No Third-Party Services or SDKs</h2>
+    <p>TriLock Vault contains <strong style="color:#fff">no third-party SDKs, analytics libraries, advertising networks, crash-reporting tools, or cloud backup integrations.</strong> There are no Firebase, Google Analytics, Crashlytics, or similar components in the app.</p>
+  </section>
+
+  <!-- No internet -->
+  <section>
+    <h2>7. No Internet Access</h2>
+    <p>TriLock Vault does not request the <code>INTERNET</code> or <code>ACCESS_NETWORK_STATE</code> permissions. It cannot and does not connect to the internet under any circumstances.</p>
+  </section>
+
+  <!-- Backups -->
+  <section>
+    <h2>8. Backups</h2>
+    <p>Android's Auto Backup feature is <strong style="color:#fff">explicitly disabled</strong> (<code>android:allowBackup="false"</code>). Your encrypted vault data is <strong style="color:#fff">not backed up to Google Drive</strong> or any cloud service through the system backup mechanism.</p>
+
+    <div class="callout caution">
+      <div class="callout-icon">⚠️</div>
+      <div class="callout-body">
+        <strong>Your Data, Your Responsibility</strong>
+        If you uninstall the app or lose your device without manually exporting your <code>.trilock</code> files, your encrypted data cannot be recovered. Keep secure backups of your <code>.trilock</code> containers in a location you control.
+      </div>
+    </div>
+  </section>
+
+  <!-- Security & forensic resistance -->
+  <section>
+    <h2>9. Data Security &amp; Forensic Resistance</h2>
+    <p>TriLock Vault is designed to resist unauthorized access:</p>
+    <ul>
+      <li><strong style="color:#fff">Without the correct passphrase:</strong> All three encryption layers cannot be broken by brute force within any practical timeframe</li>
+      <li><strong style="color:#fff">Hardware seal:</strong> Containers encrypted in app-bound mode cannot be decrypted on another device</li>
+      <li><strong style="color:#fff">Brute-force cooldown:</strong> Failed unlock attempts trigger increasing delays (3s / 10s / 30s)</li>
+      <li><strong style="color:#fff">Auto-lock:</strong> The vault automatically locks when the app goes to the background</li>
+      <li><strong style="color:#fff">No temp files:</strong> Decryption never touches disk storage in plaintext form</li>
+    </ul>
+    <div class="callout note">
+      <div class="callout-icon">🛡️</div>
+      <div class="callout-body">
+        <strong>Regarding Forensic Tools</strong>
+        Without your passphrase, encrypted <code>.trilock</code> containers cannot be decrypted by any tool, including commercial forensic software. The triple-encryption with Argon2id key derivation and hardware-bound app seal is specifically designed to prevent unauthorized data extraction.
+      </div>
+    </div>
+  </section>
+
+  <!-- Children's privacy -->
+  <section>
+    <h2>10. Children's Privacy</h2>
+    <p>TriLock Vault is not directed at children under 13 years of age. The app does not knowingly collect any personal information from children. As the app collects no personal information from anyone, this requirement is satisfied by design.</p>
+  </section>
+
+  <!-- User rights -->
+  <section>
+    <h2>11. Your Rights</h2>
+    <p>Since TriLock Vault collects <strong style="color:#fff">no personal data</strong>, there is nothing for us to access, correct, delete, or export on your behalf. All your data lives only on your device, and you have full control over it at all times.</p>
+    <p>To delete your data:</p>
+    <ul>
+      <li>Use the in-app <strong style="color:#fff">Zero-Wipe &amp; Delete</strong> function for individual vault items</li>
+      <li>Or uninstall the app, which removes the entire private storage directory</li>
+    </ul>
+  </section>
+
+  <!-- Changes -->
+  <section>
+    <h2>12. Changes to This Policy</h2>
+    <p>If we update this Privacy Policy, we will post the new version with an updated <em>Last Updated</em> date. Because the app has no internet access, we recommend checking this page periodically. Continued use of the app after a policy update constitutes acceptance.</p>
+  </section>
+
+  <!-- Open source -->
+  <section>
+    <h2>13. Open Source Cryptographic Libraries</h2>
+    <p>TriLock Vault is built entirely on open, auditable cryptographic primitives:</p>
+    <ul>
+      <li><strong style="color:#fff">AES-256-GCM</strong> — Java Cryptography Architecture (JCA) / Android platform</li>
+      <li><strong style="color:#fff">ChaCha20-Poly1305</strong> — JCA / Android platform</li>
+      <li><strong style="color:#fff">Serpent-256</strong> — Bouncy Castle library (open source, MIT-licensed)</li>
+      <li><strong style="color:#fff">Argon2id</strong> — Bouncy Castle library</li>
+      <li><strong style="color:#fff">Android Keystore</strong> — Android platform API</li>
+    </ul>
+  </section>
+
+  <!-- Contact -->
+  <section>
+    <h2>14. Contact</h2>
+    <p>If you have questions about this Privacy Policy or the app's security practices:</p>
+    <ul>
+      <li><strong style="color:#fff">Email:</strong> <em>(updraftdev.info@gmail.com)</em></li>
+      
+    </ul>
+  </section>
+
+</div>
+
+<footer>
+  <p>TriLock Vault Privacy Policy &nbsp;·&nbsp; Effective November 30, 2026</p>
+  <p style="margin-top:6px">This policy reflects the actual technical implementation of TriLock Vault.<br>Privacy protections are enforced by code and Android system architecture.</p>
+</footer>
+
+</body>
+</html>
